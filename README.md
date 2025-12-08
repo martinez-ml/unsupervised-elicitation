@@ -1,1 +1,2 @@
-This repo replicates some of the results from the paper Unsupervised Elicitation of Language Models
+This repo replicates the results from the paper Unsupervised Elicitation of Language Models on a subset of the TruthfulQA dataset. Below is a chart replicating one of the graphs form the original paper:
+![Results of TruthfulQA](results.png)
